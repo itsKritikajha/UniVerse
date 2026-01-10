@@ -1,7 +1,6 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/Y9iW-vs6)
-# 🚀 [Project Name]
-### Team: [Your Team Name]
-> *A one-sentence tagline or slogan for your project goes here.*
+# 🚀 UniVerse
+### Team: FutureBits
+> *Your one-stop campus companion for lost & found, academics, notifications, and more.*
 
 ---
 
@@ -9,22 +8,23 @@
 
 | Name | Role | Email |
 | :--- | :--- | :--- |
-| **[Name]** | Team Lead | [Email] |
-| **[Name]** | Member | [Email] |
-| **[Name]** | Member | [Email] |
+| **[Team Lead]** | Team Lead | [Email] |
+| **[Member 1]** | Member | [Email] |
+| **[Member 2]** | Member | [Email] |
 
 ---
 
 ## 🎯 Problem Statement
-*Describe the specific pain point or challenge here (Keep it under 3 lines).*
-* **Context:** [Why is this a problem?]
-* **Impact:** [Who suffers from this?]
+Campus life involves scattered information, long queues, and lost items. Students struggle with accessing notes, PYQs, departmental notifications, and managing personal tasks efficiently.
+* **Context:** Universities lack a unified platform for student needs like academic resources, event notifications, and item recovery.
+* **Impact:** Students waste time in queues, lose valuable items, and miss important updates.
 
 ## 💡 Solution
-*Describe your approach and how it solves the problem.*
-1.  **Key Point 1:** [Description]
-2.  **Key Point 2:** [Description]
-3.  **Key Point 3:** [Description]
+UniVerse is a web-based platform that centralizes campus services using Firebase for real-time data and AI-powered suggestions.
+1.  **Lost & Found:** Post and search items with images and captions, powered by Gemini AI for search suggestions.
+2.  **Academic Vault:** Department-wise access to notes and PYQs with filtering by semester and exam type.
+3.  **Campus Notices:** Real-time notifications for exams, events, and hackathons, tailored by department.
+4.  **Queue Management:** QR-based slot booking to reduce waiting times.
 
 ---
 
@@ -32,28 +32,30 @@
 
 | Category | Technologies Used |
 | :--- | :--- |
-| **Frontend** | React, Tailwind, Vite |
-| **Backend** | Node.js, Express, Python |
-| **Database** | MongoDB, PostgreSQL |
-| **Tools/APIs** | Docker, OpenAI API, AWS |
+| **Frontend** | HTML, CSS, JavaScript |
+| **Backend** | Firebase (Firestore, Storage, Auth) |
+| **Database** | Firestore |
+| **Tools/APIs** | Firebase Cloud Functions, Gemini AI API |
 
 ---
 
 ## 📊 MVP Features
-- [x] **Feature 1:** [Brief description]
-- [x] **Feature 2:** [Brief description]
-- [ ] **Feature 3:** [Brief description - In Progress]
+- [x] **User Login & Profile:** Admission number, department, and photo upload.
+- [x] **Lost & Found:** Image posting, search with AI suggestions.
+- [x] **Academic Vault:** Filtered notes/PYQs by department, course, semester.
+- [x] **Campus Notices:** Department-specific exam and event notifications.
+- [ ] **Queue Management:** Slot booking (in progress).
 
 ---
 
 ## 🔗 Links & Demo
-- **🌐 Live Site:** [https://your-app.vercel.app](https://your-app.vercel.app)
-- **📂 GitHub Repo:** [Link to Repo]
-- **📹 Video Demo:** [Link to Video]
+- **🌐 Live Site:** [Deployed Link]
+- **📂 GitHub Repo:** [https://github.com/GDGoC-GalgotiasUniversity/techsprint-2026-team-futurebits](https://github.com/GDGoC-GalgotiasUniversity/techsprint-2026-team-futurebits)
+- **📹 Video Demo:** [Video Link]
 
 > **Testing Credentials**
-> * **User:** `user@demo.com`
-> * **Pass:** `hack2026`
+> * **Admission:** `12345`
+> * **Department:** `B.Tech`
 
 ---
 

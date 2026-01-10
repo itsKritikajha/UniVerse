@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Academic Vault | UniVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="firebase.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+
+<nav>
+  <b>UniVerse</b>
+  <button onclick="history.back()">← Back</button>
+</nav>
+
+<div class="card wide">
+  <h2>Academic Vault</h2>
+
+  <div id="academic-options">
+    <div class="option-row">
+      <label>Department:</label>
+      <select id="department-select">
+        <option value="">Select Department</option>
+        <option value="btech">B.Tech</option>
+        <option value="law">Law</option>
+        <option value="mba">MBA</option>
+        <option value="mse">MSE</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div class="option-row">
+      <label>Course:</label>
+      <select id="branch-select" style="display:none;">
+        <option value="">Select Course</option>
+      </select>
+    </div>
+
+    <div class="option-row">
+      <label>Semester:</label>
+      <select id="semester-select" style="display:none;">
+        <option value="">Select Semester</option>
+        <option>1</option><option>2</option><option>3</option>
+        <option>4</option><option>5</option><option>6</option>
+        <option>7</option><option>8</option>
+      </select>
+    </div>
+
+    <div class="option-row">
+      <label>Resource Type:</label>
+      <select id="resource-type-select">
+        <option value="">Select Resource Type</option>
+        <option value="notes">Notes</option>
+        <option value="pyqs">PYQs</option>
+      </select>
+    </div>
+
+    <div class="option-row">
+      <label>Exam Type:</label>
+      <select id="exam-type-select" style="display:none;">
+        <option value="">Select Exam Type</option>
+        <option value="mte">MTE</option>
+        <option value="ete">ETE</option>
+      </select>
+    </div>
+
+    <button id="get-resources-btn">Get Resources</button>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h4>Data Structures</h4>
+    <p>Notes • Uploaded by Rahul</p>
+    <small>⭐ 4.5 | ⬇ 120</small>
+  </div>
+
+  <div class="card">
+    <h4>Operating Systems</h4>
+    <p>PYQ • 2023</p>
+    <small>⭐ 4.7 | ⬇ 95</small>
+  </div>
+</div>
+
+</body>
+</html>

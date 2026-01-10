@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Campus Notices</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="firebase.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+
+<nav>
+  <b>UniVerse</b>
+  <button onclick="history.back()">← Back</button>
+</nav>
+
+<div class="card wide">
+  <h2>Campus Notices</h2>
+
+  <div id="notice-options">
+    <div class="option-row">
+      <label>Department:</label>
+      <select id="notice-department-select">
+        <option value="">Select Department</option>
+        <option value="btech">B.Tech</option>
+        <option value="law">Law</option>
+        <option value="mba">MBA</option>
+        <option value="mse">MSE</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div class="option-row">
+      <label>Course:</label>
+      <select id="notice-branch-select" style="display:none;">
+        <option value="">Select Course</option>
+      </select>
+    </div>
+
+    <button id="filter-notices-btn">Filter Notices</button>
+  </div>
+</div>
+
+<div class="sections">
+  <div class="section">
+    <h3>Exam Notices</h3>
+    <div id="exam-notices" class="grid">
+      <!-- Exam notices will be loaded here -->
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Events</h3>
+    <div id="events" class="grid">
+      <!-- Events will be loaded here -->
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lost & Found | UniVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="firebase.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+
+<nav>
+  <b>UniVerse</b>
+  <button onclick="history.back()">← Back</button>
+</nav>
+
+<div class="card wide">
+  <h2>Post Lost / Found Item</h2>
+
+  <input id="item-caption" placeholder="Caption (e.g., Found a black wallet)">
+  <input type="file" id="item-image" accept="image/*">
+  <select id="item-category">
+    <option value="">Category</option>
+    <option value="electronics">Electronics</option>
+    <option value="documents">Documents</option>
+    <option value="bags">Bags</option>
+  </select>
+
+  <select id="item-location">
+    <option value="">Location</option>
+    <option value="library">Library</option>
+    <option value="hostel">Hostel</option>
+    <option value="canteen">Canteen</option>
+  </select>
+
+  <button id="post-item-btn">Post</button>
+</div>
+
+<div class="card wide">
+  <h2>Search Lost Items</h2>
+  <input id="search-query" placeholder="Describe the lost item (e.g., red backpack)">
+  <button id="search-btn">Search</button>
+  <div id="suggestions"></div>
+</div>
+
+<div class="grid" id="items-grid">
+  <!-- Items will be loaded here -->
+</div>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UniVerse | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-bg">
+
+<div class="auth-card">
+  <h1 class="logo">
+    Uni<span>Verse</span>
+  </h1>
+  <p class="subtitle">One Campus. One Platform.</p>
+
+  <input id="name" placeholder="Enter your name">
+  <input id="admission" placeholder="Admission Number">
+  <select id="department">
+    <option value="">Select Department</option>
+    <option value="btech">B.Tech</option>
+    <option value="law">Law</option>
+    <option value="mba">MBA</option>
+    <option value="mse">MSE</option>
+    <option value="other">Other</option>
+  </select>
+  <input type="file" id="profile-photo" accept="image/*">
+  <button onclick="login()">Enter UniVerse</button>
+
+  <p class="team">by <b>FutureBits</b></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

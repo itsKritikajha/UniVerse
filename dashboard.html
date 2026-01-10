@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UniVerse | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-logo">Uni<span>Verse</span></div>
+  <ul>
+    <li>Home</li>
+    <li>Academics</li>
+    <li>Campus Life</li>
+    <li>Services</li>
+    <li>Profile</li>
+  </ul>
+</nav>
+
+<section class="welcome">
+  <h2 id="welcome"></h2>
+  <p>Your digital campus ecosystem</p>
+</section>
+
+<section class="grid">
+
+  <div class="card">
+    <h3>📚 Academic Vault</h3>
+    <p>Notes, PYQs, syllabus & labs</p>
+  </div>
+
+  <div class="card">
+    <h3>📢 Campus Notice Hub</h3>
+    <p>Exams, events, placements</p>
+  </div>
+
+  <div class="card">
+    <h3>🔍 Lost & Found</h3>
+    <p>Smart item recovery system</p>
+  </div>
+
+  <div class="card">
+    <h3>⏱ Smart Queue</h3>
+    <p>QR-based slot booking</p>
+  </div>
+
+  <div class="card">
+    <h3>🎭 Campus Life</h3>
+    <p>Clubs, fests & volunteering</p>
+  </div>
+
+  <div class="card">
+    <h3>💼 Placements</h3>
+    <p>Companies, eligibility & resume</p>
+  </div>
+
+</section>
+
+<script>
+  document.getElementById("welcome").innerText =
+    "Welcome, " + localStorage.getItem("name");
+</script>
+
+</body>
+</html>
