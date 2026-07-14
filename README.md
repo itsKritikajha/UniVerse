@@ -44,7 +44,7 @@ To connect Firebase later:
 
 ## Repository
 
-[GitHub Repository](https://github.com/GDGoC-GalgotiasUniversity/techsprint-2026-team-futurebits)
+[GitHub Repository](https://github.com/itsKritikajha/UniVerse)
 
 ## Acknowledgement
 
