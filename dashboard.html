@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UniVerse | Dashboard</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -9,11 +11,11 @@
 <nav class="navbar">
   <div class="nav-logo">Uni<span>Verse</span></div>
   <ul>
-    <li>Home</li>
-    <li>Academics</li>
-    <li>Campus Life</li>
-    <li>Services</li>
-    <li>Profile</li>
+    <li><a href="dashboard.html">Home</a></li>
+    <li><a href="academic.html">Academics</a></li>
+    <li><a href="notice.html">Notices</a></li>
+    <li><a href="lostfound.html">Lost & Found</a></li>
+    <li><a href="queue.html">Queue</a></li>
   </ul>
 </nav>
 
@@ -23,42 +25,40 @@
 </section>
 
 <section class="grid">
+  <a class="card" href="academic.html">
+    <h3>Academic Vault</h3>
+    <p>Notes, PYQs, syllabus and lab resources.</p>
+  </a>
+
+  <a class="card" href="notice.html">
+    <h3>Campus Notice Hub</h3>
+    <p>Exam updates, events and placement alerts.</p>
+  </a>
+
+  <a class="card" href="lostfound.html">
+    <h3>Lost & Found</h3>
+    <p>Post, search and recover campus items.</p>
+  </a>
+
+  <a class="card" href="queue.html">
+    <h3>Smart Queue</h3>
+    <p>QR-based slot booking for campus services.</p>
+  </a>
 
   <div class="card">
-    <h3>📚 Academic Vault</h3>
-    <p>Notes, PYQs, syllabus & labs</p>
+    <h3>Campus Life</h3>
+    <p>Clubs, fests and volunteering opportunities.</p>
   </div>
 
   <div class="card">
-    <h3>📢 Campus Notice Hub</h3>
-    <p>Exams, events, placements</p>
+    <h3>Placements</h3>
+    <p>Companies, eligibility and resume support.</p>
   </div>
-
-  <div class="card">
-    <h3>🔍 Lost & Found</h3>
-    <p>Smart item recovery system</p>
-  </div>
-
-  <div class="card">
-    <h3>⏱ Smart Queue</h3>
-    <p>QR-based slot booking</p>
-  </div>
-
-  <div class="card">
-    <h3>🎭 Campus Life</h3>
-    <p>Clubs, fests & volunteering</p>
-  </div>
-
-  <div class="card">
-    <h3>💼 Placements</h3>
-    <p>Companies, eligibility & resume</p>
-  </div>
-
 </section>
 
 <script>
   document.getElementById("welcome").innerText =
-    "Welcome, " + localStorage.getItem("name");
+    "Welcome, " + (localStorage.getItem("name") || "Student");
 </script>
 
 </body>

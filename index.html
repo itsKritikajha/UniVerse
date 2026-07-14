@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UniVerse | Login</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,8 +14,8 @@
   </h1>
   <p class="subtitle">One Campus. One Platform.</p>
 
-  <input id="name" placeholder="Enter your name">
-  <input id="admission" placeholder="Admission Number">
+  <input id="name" placeholder="Enter your name" autocomplete="name">
+  <input id="admission" placeholder="Admission Number" autocomplete="off">
   <select id="department">
     <option value="">Select Department</option>
     <option value="btech">B.Tech</option>
@@ -28,6 +30,6 @@
   <p class="team">by <b>FutureBits</b></p>
 </div>
 
-<script src="app.js"></script>
+<script src="app.js" defer></script>
 </body>
 </html>

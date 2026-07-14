@@ -1,63 +1,51 @@
-# 🚀 UniVerse
+# UniVerse
+
 ### Team: FutureBits
-> *Your one-stop campus companion for lost & found, academics, notifications, and more.*
 
----
+UniVerse is a one-stop campus companion for academic resources, campus notices, lost and found support, and queue management.
 
-## 👥 Team Details
+## Problem Statement
 
-| Name | Role | Email |
-| :--- | :--- | :--- |
-| **[Team Lead]** | Team Lead | [Email] |
-| **[Member 1]** | Member | [Email] |
-| **[Member 2]** | Member | [Email] |
+Campus information is often scattered across notice boards, chat groups, departments, and manual help desks. Students lose time finding notes, PYQs, official updates, lost items, and service queues.
 
----
+## Solution
 
-## 🎯 Problem Statement
-Campus life involves scattered information, long queues, and lost items. Students struggle with accessing notes, PYQs, departmental notifications, and managing personal tasks efficiently.
-* **Context:** Universities lack a unified platform for student needs like academic resources, event notifications, and item recovery.
-* **Impact:** Students waste time in queues, lose valuable items, and miss important updates.
+UniVerse centralizes daily campus workflows into a simple student dashboard:
 
-## 💡 Solution
-UniVerse is a web-based platform that centralizes campus services using Firebase for real-time data and AI-powered suggestions.
-1.  **Lost & Found:** Post and search items with images and captions, powered by Gemini AI for search suggestions.
-2.  **Academic Vault:** Department-wise access to notes and PYQs with filtering by semester and exam type.
-3.  **Campus Notices:** Real-time notifications for exams, events, and hackathons, tailored by department.
-4.  **Queue Management:** QR-based slot booking to reduce waiting times.
+- **Academic Vault:** Department, course, semester, notes, and PYQ filtering.
+- **Campus Notice Hub:** Exam and event notices filtered by department/course.
+- **Lost & Found:** Post and search lost or found items, with suggestion prompts.
+- **Smart Queue:** Mock QR-based queue token flow for campus services.
 
----
+## Tech Stack
 
-## 🛠 Tech Stack
-
-| Category | Technologies Used |
+| Category | Technologies |
 | :--- | :--- |
-| **Frontend** | HTML, CSS, JavaScript |
-| **Backend** | Firebase (Firestore, Storage, Auth) |
-| **Database** | Firestore |
-| **Tools/APIs** | Firebase Cloud Functions, Gemini AI API |
+| Frontend | HTML, CSS, JavaScript |
+| Data / Backend Ready | Firebase Firestore, Firebase Storage |
+| AI Ready | Gemini API suggestion flow placeholder |
 
----
+## How to Run
 
-## 📊 MVP Features
-- [x] **User Login & Profile:** Admission number, department, and photo upload.
-- [x] **Lost & Found:** Image posting, search with AI suggestions.
-- [x] **Academic Vault:** Filtered notes/PYQs by department, course, semester.
-- [x] **Campus Notices:** Department-specific exam and event notifications.
-- [ ] **Queue Management:** Slot booking (in progress).
+Open `index.html` in a browser and complete the login form. The app runs in demo mode by default, so judges can test the flow without Firebase keys.
 
----
+To connect Firebase later:
 
-## 🔗 Links & Demo
-- **🌐 Live Site:** [Deployed Link]
-- **📂 GitHub Repo:** [https://github.com/GDGoC-GalgotiasUniversity/techsprint-2026-team-futurebits](https://github.com/GDGoC-GalgotiasUniversity/techsprint-2026-team-futurebits)
-- **📹 Video Demo:** [Video Link]
+1. Add your Firebase project values in `firebase.js`.
+2. Set `USE_FIREBASE` to `true` in `app.js`.
+3. Create Firestore collections named `notesAndPYQs`, `lostfound`, and `notices`.
 
-> **Testing Credentials**
-> * **Admission:** `12345`
-> * **Department:** `B.Tech`
+## Demo Flow
 
----
+1. Login with any name, admission number, and department.
+2. Complete the profile page.
+3. Use the dashboard cards to open Academics, Notices, Lost & Found, and Smart Queue.
+4. Test Lost & Found posting and searching in local demo mode.
 
-### 🏆 Acknowledgements
-This project was developed during **TechSprint Hackathon 2026**, organized by **GDG on Campus Galgotias University**.
+## Repository
+
+[GitHub Repository](https://github.com/GDGoC-GalgotiasUniversity/techsprint-2026-team-futurebits)
+
+## Acknowledgement
+
+Built for TechSprint Hackathon 2026 by Team FutureBits.

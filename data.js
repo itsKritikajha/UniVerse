@@ -1,14 +1,12 @@
-// Mock data for UniVerse
-
 export const lostFoundData = [
   { item: "Black Wallet", foundAt: "Library", keptAt: "Security Office" },
   { item: "ID Card", foundAt: "CSE Block", keptAt: "ERP Cell" }
 ];
 
 export const noticesData = [
-  { dept: "BTECH", text: "TechSprint Hackathon – Register Now!" },
+  { dept: "BTECH", text: "TechSprint Hackathon - Register Now!" },
   { dept: "BTECH", text: "MTE Schedule Released" },
-  { dept: "ALL", text: "Campus Fest – Fresher’s Night" }
+  { dept: "ALL", text: "Campus Fest - Freshers Night" }
 ];
 
 export const academicData = [

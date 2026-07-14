@@ -1,162 +1,74 @@
-# Complete guide for Githiub
+# Participant Guide
 
-## 🔄 Team Collaboration Workflow {Github Classroom Collabration}
+## TechSprint 2026 Team Assignment
 
-## TechSprint 2026 – Team Assignment
+This guide helps team members collaborate on the GitHub Classroom repository for UniVerse.
 
-- **GitHub Classroom Link**  
-  https://classroom.github.com/a/Y9iW-vs6
+## Useful Links
 
-- **Demonstration Videos**  
-  Videos explaining how to create a team and add members in a GitHub Classroom assignment:  
-  https://drive.google.com/drive/folders/1gJgVDXgXh_6MCyiTPLQZ3PELdqIZpV88?usp=drive_link
+- GitHub Classroom Link: https://classroom.github.com/a/Y9iW-vs6
+- Demonstration Videos: https://drive.google.com/drive/folders/1gJgVDXgXh_6MCyiTPLQZ3PELdqIZpV88?usp=drive_link
+- Google Tech Setup Guide: https://docs.google.com/document/d/18CCbU5NYa7SxY9wyShBPaxaUBElHA4HKcgkOGqnzRu4/edit?usp=sharing
 
-- **Google Tech Setup Guides**  
-  Documents explaining how to setup some basic Google Technologies:  
-[  https://drive.google.com/drive/folders/1gJgVDXgXh_6MCyiTPLQZ3PELdqIZpV88?usp=drive_link
-](https://docs.google.com/document/d/18CCbU5NYa7SxY9wyShBPaxaUBElHA4HKcgkOGqnzRu4/edit?usp=sharing)
+## Team Lead Setup
 
-### Team Lead Setup:
-```
-1. clone the repo
+```bash
 git clone <classroom-repo-link> .
-2.Work on project
 git pull
 git add .
 git commit -m "Initial project setup"
 git push origin main
 ```
-### Team Members Setup:
-```
-1. clone this team repo
- git clone <team-repo-link> .
- git pull origin main
- Make changes
- git pull origin main      # Always sync first
- git add .
- git commit -m "Your feature"
- git push origin main
-```
 
-# Setup for Github 
-```
-Install git from browser and Run
-git config --global user.name "Your Name"                 # configure your name
-git config --global user.email "your.email@example.com"   # configure your github mail
-
-```
-### After this will redirect to Authrization where you can authrize github and work on it.
-### for small video for reference = https://www.youtube.com/watch?v=ufKRYe8ZPaw
-# Complete Git Commands Reference Guide
-
-## 📋 Essential Git Workflow Commands
-
-### 1. Repository Setup & Cloning
-```
-git clone <repository-url>          # Clone repository to local
-git clone <repository-url> .        # Clone into current directory
-git clone -b <branch> <url>         # Clone specific branch
-```
-
-
-### 2. Checking Status \& History
+## Team Member Setup
 
 ```bash
-git status                           # Current working directory status
-git log                              # Full commit history
-git log --oneline                    # One-line commit history
-git log --graph --oneline --all      # Visual branch graph
-git diff                             # See unstaged changes
-git diff --staged                    # See staged changes
+git clone <team-repo-link> .
+git pull origin main
+git add .
+git commit -m "Your feature"
+git push origin main
 ```
 
-
-### 3. Staging \& Committing
+## Git Setup
 
 ```bash
-git add <file>                       # Stage specific file
-git add .                            # Stage all changes
-git add -A                           # Stage all changes (including deletions)
-git commit -m "Your commit message"  # Commit with message
-git commit -am "message"             # Stage & commit tracked files
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
 ```
 
-
-### 4. Branch Management
+## Daily Workflow
 
 ```bash
-git branch                           # List branches
-git branch -a                        # List all branches (local+remote)
-git checkout <branch>                # Switch to branch
-git checkout -b <branch>             # Create & switch to new branch
-git branch -d <branch>               # Delete local branch
-git push origin --delete <branch>    # Delete remote branch
+git pull origin main
+# Make changes
+git status
+git add .
+git commit -m "Describe your change"
+git push origin main
 ```
 
-
-### 5. Remote \& Sync Operations
+## Helpful Commands
 
 ```bash
-git pull                             # Fetch & merge from remote
-git pull origin main                 # Pull specific branch
-git push origin main                 # Push to remote main branch
-git push -u origin main              # Push & set upstream
-git fetch                            # Fetch remote changes only
-git remote -v                        # View remote URLs
+git status
+git log --oneline
+git diff
+git diff --staged
+git branch
+git checkout -b <branch-name>
+git stash
+git stash pop
 ```
 
-
-
-## ⚠️ Troubleshooting Commands
-
-### Merge Conflicts
+## Merge Conflict Flow
 
 ```bash
-git pull origin main                 # Get latest changes
-# Edit conflicted files manually
+git pull origin main
+# Resolve conflicted files in the editor
 git add <resolved-files>
 git commit -m "Resolve merge conflicts"
 git push origin main
 ```
 
-
-### Reset \& Undo
-
-```bash
-git checkout -- <file>               # Discard changes to file
-git reset HEAD <file>                # Unstage file
-git reset --hard HEAD                # Discard all local changes
-git revert <commit-hash>             # Undo commit safely
-```
-
-
-### Stash Changes (Temporary Save)
-
-```bash
-git stash                            # Save uncommitted changes
-git stash pop                        # Restore stashed changes
-git stash list                       # List stashes
-```
-
-
-
-## 📱 Quick Copy-Paste Commands
-
-**Daily Workflow:**
-
-```bash
-git pull origin main
-# Make changes...
-git add .
-git commit -m "Your descriptive message"
-git push origin main
-```
-
-**Emergency Reset:**
-
-```bash
-git reset --hard origin/main
-git pull
-```
-
-<h1 style="text-align: center;">  HAPPY HACKATHON </h1>
+Happy hacking.

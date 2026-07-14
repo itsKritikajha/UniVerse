@@ -1,34 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Profile | UniVerse</title>
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body class="center">
 
-<div class="card">
+<main class="card">
   <h2>Complete Profile</h2>
 
-  <input id="admission" placeholder="Admission Number">
+  <input id="admission" placeholder="Admission Number" autocomplete="off">
   <select id="degree">
-    <option>B.Tech</option>
-    <option>Law</option>
-    <option>MBA</option>
+    <option value="B.Tech">B.Tech</option>
+    <option value="Law">Law</option>
+    <option value="MBA">MBA</option>
+    <option value="MSE">MSE</option>
   </select>
   <select id="course">
-    <option>CSE</option>
-    <option>CSE (AI-ML)</option>
-    <option>Data Science</option>
+    <option value="CSE">CSE</option>
+    <option value="CSE (AI-ML)">CSE (AI-ML)</option>
+    <option value="Data Science">Data Science</option>
+    <option value="ECE">ECE</option>
+    <option value="ME">ME</option>
   </select>
   <select id="semester">
-    <option>1</option><option>2</option><option>3</option>
-    <option>4</option><option>5</option><option>6</option>
-    <option>7</option><option>8</option>
+    <option>1</option><option>2</option><option>3</option><option>4</option>
+    <option>5</option><option>6</option><option>7</option><option>8</option>
   </select>
 
   <button onclick="saveProfile()">Continue</button>
-</div>
+</main>
 
-<script src="app.js"></script>
 </body>
 </html>

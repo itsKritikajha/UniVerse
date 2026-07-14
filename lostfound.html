@@ -1,50 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lost & Found | UniVerse</title>
   <link rel="stylesheet" href="style.css">
-  <script type="module" src="firebase.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
 
 <nav>
-  <b>UniVerse</b>
-  <button onclick="history.back()">← Back</button>
+  <b class="nav-logo">Uni<span>Verse</span></b>
+  <button onclick="history.back()">Back</button>
 </nav>
 
-<div class="card wide">
-  <h2>Post Lost / Found Item</h2>
+<main>
+  <section class="card wide">
+    <h2>Post Lost / Found Item</h2>
 
-  <input id="item-caption" placeholder="Caption (e.g., Found a black wallet)">
-  <input type="file" id="item-image" accept="image/*">
-  <select id="item-category">
-    <option value="">Category</option>
-    <option value="electronics">Electronics</option>
-    <option value="documents">Documents</option>
-    <option value="bags">Bags</option>
-  </select>
+    <input id="item-caption" placeholder="Caption, for example: Found a black wallet">
+    <input type="file" id="item-image" accept="image/*">
+    <select id="item-category">
+      <option value="">Category</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Documents">Documents</option>
+      <option value="Bags">Bags</option>
+    </select>
 
-  <select id="item-location">
-    <option value="">Location</option>
-    <option value="library">Library</option>
-    <option value="hostel">Hostel</option>
-    <option value="canteen">Canteen</option>
-  </select>
+    <select id="item-location">
+      <option value="">Location</option>
+      <option value="Library">Library</option>
+      <option value="Hostel">Hostel</option>
+      <option value="Canteen">Canteen</option>
+    </select>
 
-  <button id="post-item-btn">Post</button>
-</div>
+    <button id="post-item-btn">Post Item</button>
+  </section>
 
-<div class="card wide">
-  <h2>Search Lost Items</h2>
-  <input id="search-query" placeholder="Describe the lost item (e.g., red backpack)">
-  <button id="search-btn">Search</button>
-  <div id="suggestions"></div>
-</div>
+  <section class="card wide">
+    <h2>Search Lost Items</h2>
+    <input id="search-query" placeholder="Describe the lost item, for example: red backpack">
+    <button id="search-btn">Search</button>
+    <div id="suggestions"></div>
+  </section>
 
-<div class="grid" id="items-grid">
-  <!-- Items will be loaded here -->
-</div>
+  <section class="grid" id="items-grid"></section>
+</main>
 
 </body>
 </html>
